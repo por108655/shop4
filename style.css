@@ -1,0 +1,451 @@
+/* นำเข้า Google Font (Kanit) */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Kanit", sans-serif;
+    color: #25352B;
+}
+
+body {
+    background-color: #ECFFD8;
+    min-height: 100vh;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    position: relative;
+    z-index: 100;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E8E3E3;
+    box-shadow: 0 8px 24px #2B492812;
+}
+
+nav .box {
+    max-width: 1200px;
+    padding: 0 12px;
+    min-height: 82px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+/* โลโก้ */
+.box .logo {
+    display: flex;
+    align-items: center;
+    color: #2D6B38;
+    text-decoration: none;
+}
+
+.box .logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.box .logo h2 {
+    margin-left: 10px;
+    color: #2D6B38;
+}
+
+.box .title-sub {
+    color: #F08A32;
+}
+
+/* เมนู */
+.box .menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.box .menu li a {
+    display: flex;
+    align-items: center;
+    padding: 4px 18px;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.box .menu li a:hover {
+    color: #28733A;
+    background-color: #EDF6E8;
+}
+
+/* โปรไฟล์และตะกร้าด้านขวา */
+.box .profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.box .profile .cart {
+    position: relative;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    background: transparent;
+    padding: 5px;
+}
+
+.box .profile .cart i {
+    font-size: 24px;
+    color: #25352B;
+}
+
+.box .profile .cart p {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 20px;
+    height: 20px;
+    background-color: #E53935;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+.box .profile .profile-image img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #AAAAAA;
+}
+
+/* ================= SHOP SECTION ================= */
+.shop {
+    width: min(100% - 40px, 1400px);
+    margin: 0 auto;
+    padding: 40px 0 72px;
+}
+
+.shop .product-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.shop .product-card {
+    border: 1px solid #D5E0DF;
+    border-radius: 18px;
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 24px #304C2B0D;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.shop .product-card:hover {
+    box-shadow: 0 14px 30px #304C2B18;
+    transform: translateY(-3px);
+}
+
+.shop .product-card .product-image {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #EDF6E8;
+}
+
+.shop .product-info {
+    padding: 15px;
+}
+
+.shop .product-info h2 {
+    color: #2D5935;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.shop .product-info label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #59675B;
+    font-size: 0.9rem;
+}
+
+.shop .product-info .quantity {
+    width: 76px;
+    height: 38px;
+    padding: 0 8px;
+    border: 1px solid #DCE7D7;
+    background-color: #FDFDF9;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.shop .product-info .add-to-cart {
+    width: 100%;
+    min-height: 43px;
+    margin-top: 13px;
+    border: 0;
+    border-radius: 10px;
+    color: #FFFFFF;
+    background-color: #3B8248;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.shop .product-info .add-to-cart i {
+    margin-right: 6px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.shop .product-info .add-to-cart:hover {
+    background-color: #2E6E3B;
+}
+
+/* ================= CART OVERLAY ================= */
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.45);
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.cart-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ตะกร้าสินค้าด้านขวา */
+.cart-panel {
+    width: 380px;
+    max-width: 90%;
+    height: 100%;
+    padding: 18px;
+
+    background-color: #FFFFFF;
+    box-shadow: -5px 0 25px rgba(0, 0, 0, 0.15);
+
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+}
+
+.cart-overlay.active .cart-panel {
+    transform: translateX(0);
+}
+
+/* หัวตะกร้า */
+.cart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #E8E8E8;
+}
+
+.cart-panel h2 {
+    color: #2D5935;
+    font-size: 20px;
+}
+
+.cart-panel h2 i {
+    color: #3B8248;
+    margin-right: 5px;
+    font-size: 19px;
+}
+
+/* ปุ่มปิดตะกร้า */
+.close-cart {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: #F1F1F1;
+    color: #333333;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+.close-cart:hover {
+    background-color: #FFCDD2;
+    color: #D32F2F;
+}
+
+/* รายการสินค้าในตะกร้า */
+#cart-items {
+    flex: 1;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.cart-item img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #EDF6E8;
+}
+
+.cart-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.cart-info h3 {
+    color: #2D5935;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.cart-info p {
+    color: #777777;
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cart-controls button {
+    min-width: 25px;
+    height: 25px;
+    padding: 2px 7px;
+    border: none;
+    border-radius: 5px;
+    background-color: #E8F5E9;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.cart-controls button:hover {
+    background-color: #C8E6C9;
+}
+
+.cart-controls .remove-item {
+    background-color: #FFEBEE;
+    color: #D32F2F;
+}
+
+.cart-controls .remove-item:hover {
+    background-color: #FFCDD2;
+}
+
+/* ตะกร้าว่าง */
+.empty-cart {
+    text-align: center;
+    color: #999999;
+    font-size: 14px;
+    padding: 30px 5px;
+}
+
+/* สรุปจำนวน */
+.cart-footer {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #E8E8E8;
+}
+
+.cart-footer p {
+    font-size: 14px;
+    color: #59675B;
+}
+
+.cart-footer strong {
+    color: #2D6B38;
+}
+
+/* ปุ่มล้างตะกร้า */
+.clear-cart {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #E74C3C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.clear-cart i {
+    color: #FFFFFF;
+    margin-right: 5px;
+}
+
+.clear-cart:hover {
+    background-color: #C0392B;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1100px) {
+    .shop .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+    nav .box {
+        gap: 10px;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .box .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .shop .product-grid {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cart-panel {
+        width: 380px;
+    }
+}
+
+@media (max-width: 450px) {
+    .shop .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-panel {
+        width: 100%;
+        max-width: 100%;
+    }
+}

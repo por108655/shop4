@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Shop</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="box">
+
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Logo">
+                <h2>Fruit <sub class="title-sub">shop</sub></h2>
+            </a>
+
+            <ul class="menu">
+                <li><a href="#products">สินค้าทั้งหมด</a></li>
+            </ul>
+
+            <div class="profile">
+                <button type="button" class="cart" id="open-cart" aria-label="เปิดตะกร้าสินค้า">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p id="cart-count">0</p>
+                </button>
+
+                <div class="profile-image">
+                    <img src="profile.jpg" alt="Profile">
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- SHOP -->
+    <section class="shop" id="products">
+
+        <!-- รายการสินค้า -->
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://image.makewebcdn.com/makeweb/m_1920x0/2nvp7NtPx/DefaultData/%E0%B9%81%E0%B8%AD%E0%B9%8A%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%81%E0%B8%94%E0%B8%87_1.jpg" alt="Apple" class="product-image">
+                <div class="product-info">
+                    <h2>Apple</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://inwfile.com/s-dz/jzz8d8.jpg" alt="blueberry" class="product-image">
+                <div class="product-info">
+                    <h2>blueberry</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpijdNv9CaASdL3VPnI1Win-rct_GdLKJGQKTgEH1_4KFP_EirtuTVsik&s=10" alt="pineapple" class="product-image">
+                <div class="product-info">
+                    <h2>pineapple</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLxJfIpTaHtDij3fP-keZgf0mjdHg0_5A2DaQcBiFlcsvjL_Ebd-RfuE4&s=10=" alt="watermelon" class="product-image">
+                <div class="product-info">
+                    <h2>watermelon</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyWojjxk7iFw1KAD88W1W91HrEroq5hSgTXCsNG6-8IQ&s=10=" alt="orange" class="product-image">
+                <div class="product-info">
+                    <h2>orange</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.budsayaton.com/images/%E0%B8%9C%E0%B8%A5%E0%B9%84%E0%B8%A1%E0%B9%89-1.webp" alt="Honeydew melon" class="product-image">
+                <div class="product-info">
+                    <h2>Honeydew melon</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://s3-bkk.nipa.cloud/cosmenet-in-th/upload/webboard/newImages/GnDI/1691379850479.jpg" alt="strawberry" class="product-image">
+                <div class="product-info">
+                    <h2>strawberry</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://png.pngtree.com/png-vector/20250725/ourlarge/pngtree-fresh-durian-close-up-with-opened-durian-fruit-png-image_16833303.webp" alt="durian" class="product-image">
+                <div class="product-info">
+                    <h2>durian</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://inwfile.com/s-cw/doc9ze.png" alt="coconut" class="product-image">
+                <div class="product-info">
+                    <h2>coconut</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://quinl.quinlcdn.com/productImages/UploadImages/1702/1486550841_56357.jpg" alt="grape" class="product-image">
+                <div class="product-info">
+                    <h2>grape</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://png.pngtree.com/png-clipart/20250105/original/pngtree-a-single-ripe-mango-with-smooth-png-image_18737171.png" alt="mango" class="product-image">
+                <div class="product-info">
+                    <h2>mango</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://spfresh.co.th/wp-content/uploads/2022/12/%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-1-1064x1200.jpg" alt="Dragon fruit" class="product-image">
+                <div class="product-info">
+                    <h2>Dragon fruit</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://shopee.co.th/blog/wp-content/uploads/2022/02/lychee.jpg" alt="Lychee" class="product-image">
+                <div class="product-info">
+                    <h2>Lychee</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://shopee.co.th/blog/wp-content/uploads/2022/02/rambutan.jpg" alt="rambutan" class="product-image">
+                <div class="product-info">
+                    <h2>rambutan</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.samunpri.com/fruit/wp-content/uploads/2021/11/%E0%B8%81%E0%B8%B5%E0%B8%A7%E0%B8%B5.jpg" alt="kiwi" class="product-image">
+                <div class="product-info">
+                    <h2>kiwi</h2>
+                    <label>จำนวน
+                        <input type="number" class="quantity" min="1" value="1">
+                    </label>
+                    <button type="button" class="add-to-cart">
+                        <i class="fa-solid fa-cart-plus"></i> เพิ่มลงในตะกร้า
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- พื้นหลังและตะกร้าสินค้าด้านขวา -->
+    <div class="cart-overlay" id="cart-overlay">
+
+        <aside class="cart-panel" id="cart-panel">
+
+            <div class="cart-header">
+                <h2>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    ตะกร้าสินค้า
+                </h2>
+
+                <button type="button" class="close-cart" id="close-cart" aria-label="ปิดตะกร้า">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div id="cart-items">
+                <p class="empty-cart">ยังไม่มีสินค้าในตะกร้า</p>
+            </div>
+
+            <div class="cart-footer">
+                <p>จำนวนสินค้าทั้งหมด: <strong id="total-items">0</strong> ชิ้น</p>
+
+                <button type="button" class="clear-cart" id="clear-cart">
+                    <i class="fa-solid fa-trash"></i> ล้างตะกร้า
+                </button>
+            </div>
+
+        </aside>
+    </div>
+
+</body>
+</html>
